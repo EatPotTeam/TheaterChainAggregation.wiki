@@ -336,13 +336,22 @@ Welcome to the TheaterChainAggregation wiki!
 
 #### API
 
-- URI: `/broadcast/:broadcast_id`
+* URI: `/broadcast/:broadcast_id`
 
-- Method: DELETE
+* Method: DELETE
 
-- Request body:
+* Request body:
 
-  - 如果没有传入json或json为空
+  ````json
+  {
+    "row": 2,
+    "col": 3
+  }
+  ````
+
+* Response body:
+
+  * 如果没有传入json或json为空
 
     ````json
     {
@@ -350,7 +359,7 @@ Welcome to the TheaterChainAggregation wiki!
     }
     ````
 
-  - 如果座位并没有被锁
+  * 如果座位并没有被锁
 
     返回404
 
