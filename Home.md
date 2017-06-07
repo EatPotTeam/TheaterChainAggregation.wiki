@@ -34,8 +34,7 @@ Welcome to the TheaterChainAggregation wiki!
 * Response:
 
   ````json
-  {
-    "results": [
+  [
       {
         "movieId": 208054, 
         "movieName": "\u84dd\u7cbe\u7075\uff1a\u5931\u843d\u7684\u6751\u5e84", 
@@ -51,8 +50,7 @@ Welcome to the TheaterChainAggregation wiki!
         "movieName": "\u6bd2\u3002\u8beb", 
         "pic_url": "http://img5.mtime.cn/mt/2017/04/24/133049.69960821.jpg"
       }
-    ]
-  }
+  ]
   ````
 
   注：
@@ -71,7 +69,6 @@ Welcome to the TheaterChainAggregation wiki!
 
   ````json
   {
-    "result": {
       "actors": "\u66fc\u8fea\u00b7\u5e15\u5ef7\u91d1 Mandy Patinkin,\u96f7\u6069\u00b7\u5a01\u5c14\u68ee Rainn Wilson,\u9edb\u7c73\u00b7\u6d1b\u74e6\u6258 Demi Lovato,\u4e39\u5c3c\u00b7\u666e\u8fea Danny Pudi", 
       "also_known_as": "\u84dd\u7cbe\u70753", 
       "country": "\u7f8e\u56fd", 
@@ -90,7 +87,6 @@ Welcome to the TheaterChainAggregation wiki!
       "type": null, 
       "writers": "\u51ef\u5229\u00b7\u67ef\u514b\u5e15\u7279\u91cc\u514b,\u514b\u91cc\u65af\u00b7\u4f2f\u5947,...", 
       "year": "2017"
-    }
   }
   ````
 
@@ -105,8 +101,7 @@ Welcome to the TheaterChainAggregation wiki!
 - Response:
 
   ````json
-  {
-    "result": [
+  [
       {
         "address": "\u5317\u4eac\u8def312\u53f7\u9752\u5e74\u6587\u5316\u5bab\u4e8c\u697c\uff08\u665a\u4e0a22\u70b9\u540e\u8bf7\u7531\u9752\u5bab\u5357\u95e8\u5165\uff09", 
         "cinemaId": 465, 
@@ -142,8 +137,7 @@ Welcome to the TheaterChainAggregation wiki!
         "latitude": 23.28988, 
         "longitude": 113.8249
       }
-    ]
-  }
+  ]
   ````
 
 ## Cinema
@@ -159,8 +153,7 @@ Welcome to the TheaterChainAggregation wiki!
 - Response:
 
   ````json
-  {
-    "results": [
+  [
       {
         "address": "\u5317\u4eac\u8def312\u53f7\u9752\u5e74\u6587\u5316\u5bab\u4e8c\u697c\uff08\u665a\u4e0a22\u70b9\u540e\u8bf7\u7531\u9752\u5bab\u5357\u95e8\u5165\uff09", 
         "cinemaName": "\u534e\u5f71\u9752\u5bab\u7535\u5f71\u57ce", 
@@ -181,8 +174,7 @@ Welcome to the TheaterChainAggregation wiki!
         "telephone": "020-36077789", 
         "trafficRoutes": "\u516c\u4ea4\u8f66\uff1a424\u8def\u4e91\u9704\u8857\u7ad9\n        199\u8def\u3001742\u8def\u4e91\u57ce\u897f\u8def\uff08\u4e91\u57ce\u5357\u56db\u8def\u53e3\uff09\u7ad9\n\u5730\u94c1\uff1a\u767d\u4e91\u516c\u56ed\u7ad9A\u51fa\u53e3"
       }
-    ]
-  }
+  ]
   ````
 
 ### 获取指定影院的所有电影排期
@@ -197,7 +189,6 @@ Welcome to the TheaterChainAggregation wiki!
 
   ````json
   {
-    "result": {
       "cinema_info": {
         "address": "\u5317\u4eac\u8def312\u53f7\u9752\u5e74\u6587\u5316\u5bab\u4e8c\u697c\uff08\u665a\u4e0a22\u70b9\u540e\u8bf7\u7531\u9752\u5bab\u5357\u95e8\u5165\uff09", 
         "city": "\u5e7f\u5dde", 
@@ -251,7 +242,6 @@ Welcome to the TheaterChainAggregation wiki!
           "pic_url": "http://img5.mtime.cn/mt/2017/04/25/111538.60897966.jpg"
         }
       ]
-    }
   }
   ````
 
@@ -268,8 +258,7 @@ Welcome to the TheaterChainAggregation wiki!
 - Response:
 
   ````json
-  {
-    "result": [
+  [
       {
         "broadcastId": 1, 
         "col": 1, 
@@ -280,8 +269,7 @@ Welcome to the TheaterChainAggregation wiki!
         "col": 1, 
         "row": 2
       }
-    ]
-  }
+  ]
   ````
 
   注：
@@ -308,7 +296,7 @@ Welcome to the TheaterChainAggregation wiki!
 
 * Response body:
 
-  * 如果没有传入json或json为空
+  * 如果没有传入json或json为空，返回400
 
     ````json
     {
@@ -316,7 +304,7 @@ Welcome to the TheaterChainAggregation wiki!
     }
     ````
 
-  * 如果座位已经被锁了
+  * 如果座位已经被锁了， 返回401
 
     ````json
     {
@@ -351,7 +339,7 @@ Welcome to the TheaterChainAggregation wiki!
 
 * Response body:
 
-  * 如果没有传入json或json为空
+  * 如果没有传入json或json为空， 返回400
 
     ````json
     {
@@ -371,5 +359,4 @@ Welcome to the TheaterChainAggregation wiki!
     }
     ````
 
-    ​
-
+    
